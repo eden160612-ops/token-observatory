@@ -1319,7 +1319,7 @@
     const entries = day.records.length
       ? day.records
           .map(function (record) {
-            const color = state.model.accountColors.get(record.account) || "#4176e6";
+            const color = state.model.accountColors.get(record.account) || "#7624f4";
             const share = day.total > 0 ? (record.tokens / day.total) * 100 : 0;
             return (
               '<div class="ledger-entry' +
@@ -1821,7 +1821,7 @@
         slot.toFixed(2) +
         '" height="' +
         plotHeight +
-        '" fill="rgba(65,118,230,.065)" pointer-events="none"/>'
+        '" fill="rgba(118,36,244,.065)" pointer-events="none"/>'
     );
 
     const yFor = function (value) {
@@ -1882,7 +1882,7 @@
               );
             })
             .join(" ") +
-          '" fill="none" stroke="#4176e6" stroke-opacity=".52" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>'
+          '" fill="none" stroke="#7624f4" stroke-opacity=".52" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>'
       );
     }
 
@@ -1894,7 +1894,7 @@
         lastPoint.y.toFixed(2) +
         '" r="' +
         (compact ? 5.5 : 6.5) +
-        '" fill="#4176e6" fill-opacity=".16"/>'
+        '" fill="#7624f4" fill-opacity=".16"/>'
     );
     parts.push(
       '<circle cx="' +
@@ -1903,7 +1903,7 @@
         lastPoint.y.toFixed(2) +
         '" r="' +
         (compact ? 3 : 3.5) +
-        '" fill="#4176e6" stroke="#ffffff" stroke-width="2"/>'
+        '" fill="#7624f4" stroke="#ffffff" stroke-width="2"/>'
     );
     parts.push("</g>");
 
@@ -1920,7 +1920,7 @@
           '" y="' +
           (height - 17) +
           '" text-anchor="middle" fill="' +
-          (isLast ? "#4176e6" : "rgba(15,17,21,.46)") +
+          (isLast ? "#7624f4" : "rgba(15,17,21,.46)") +
           '" font-size="10.5"' +
           (isLast ? ' font-weight="600"' : "") +
           ">" +

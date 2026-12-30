@@ -38,11 +38,11 @@
   --border-2: rgba(15, 17, 21, 0.1);
   --border-3: rgba(15, 17, 21, 0.14);
 
-  --brand: #4176e6;
-  --brand-strong: #2f5fce;
-  --brand-soft: #edf3fe;
-  --brand-soft-2: #f5f8ff;
-  --brand-border: #c9daff;
+  --brand: #7624f4;
+  --brand-strong: #6118d8;
+  --brand-soft: #f3edff;
+  --brand-soft-2: #faf7ff;
+  --brand-border: #d9c7ff;
 
   --success: #22c55e;
   --success-ink: #15803d;
@@ -124,12 +124,12 @@ button {
 }
 
 ::selection {
-  background: rgba(65, 118, 230, 0.22);
+  background: rgba(118, 36, 244, 0.22);
   color: var(--text);
 }
 
 :focus-visible {
-  outline: 2px solid rgba(65, 118, 230, 0.55);
+  outline: 2px solid rgba(118, 36, 244, 0.55);
   outline-offset: 2px;
 }
 
@@ -391,7 +391,7 @@ svg {
   height: 6px;
   background: var(--brand);
   border-radius: 50%;
-  box-shadow: 0 0 0 3px rgba(65, 118, 230, 0.12);
+  box-shadow: 0 0 0 3px rgba(118, 36, 244, 0.12);
 }
 
 .status-pill[data-state="synced"] .status-dot {
@@ -446,7 +446,7 @@ svg {
   height: 6px;
   background: var(--brand);
   border-radius: 50%;
-  box-shadow: 0 0 0 3px rgba(65, 118, 230, 0.12);
+  box-shadow: 0 0 0 3px rgba(118, 36, 244, 0.12);
 }
 
 .hero-title {
@@ -790,7 +790,7 @@ svg {
 }
 
 .model-row:focus-visible {
-  outline: 2px solid rgba(65, 118, 230, 0.55);
+  outline: 2px solid rgba(118, 36, 244, 0.55);
   outline-offset: 2px;
 }
 
@@ -1050,7 +1050,7 @@ svg {
 
 .chart-controls button:focus-visible,
 .chart-controls select:focus-visible {
-  outline-color: rgba(65, 118, 230, 0.55);
+  outline-color: rgba(118, 36, 244, 0.55);
 }
 
 .select-wrap {
@@ -1199,7 +1199,7 @@ svg {
   margin-top: -4px;
   background: var(--brand);
   border-radius: 50%;
-  box-shadow: 0 0 0 5px rgba(65, 118, 230, 0.14);
+  box-shadow: 0 0 0 5px rgba(118, 36, 244, 0.14);
   animation: signal-pulse 2.4s ease-in-out infinite;
 }
 
@@ -1478,7 +1478,7 @@ svg {
 .account-card.is-active {
   background: var(--brand-soft-2);
   border-color: var(--brand-border);
-  box-shadow: 0 0 0 2px rgba(65, 118, 230, 0.1);
+  box-shadow: 0 0 0 2px rgba(118, 36, 244, 0.1);
 }
 
 .account-head {
@@ -1708,7 +1708,7 @@ svg {
 .search-field input:focus {
   background: #fff;
   border-color: var(--brand-border);
-  box-shadow: 0 0 0 3px rgba(65, 118, 230, 0.12);
+  box-shadow: 0 0 0 3px rgba(118, 36, 244, 0.12);
 }
 
 .search-field input::-webkit-search-cancel-button {
@@ -1954,11 +1954,11 @@ svg {
 @keyframes signal-pulse {
   0%,
   100% {
-    box-shadow: 0 0 0 5px rgba(65, 118, 230, 0.14);
+    box-shadow: 0 0 0 5px rgba(118, 36, 244, 0.14);
   }
 
   50% {
-    box-shadow: 0 0 0 9px rgba(65, 118, 230, 0.04);
+    box-shadow: 0 0 0 9px rgba(118, 36, 244, 0.04);
   }
 }
 
