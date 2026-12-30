@@ -4,45 +4,45 @@
   const DATA_URL = "data/ledger.json";
   const LEDGER_PAGE_SIZE = 8;
   const PALETTE = [
-    "#ff6b3d",
-    "#e6b34a",
-    "#5fa99b",
-    "#7091cf",
-    "#c982a9",
-    "#a8b86a",
-    "#d49763",
-    "#95a3b3",
-    "#dc6a62",
-    "#a995c7",
-    "#56a8e0",
-    "#e06c93",
-    "#8a6fd1",
-    "#42a58d",
-    "#d4ba52",
-    "#a77d5b",
-    "#6688b8",
-    "#d77d4d",
-    "#83b06a",
-    "#b78cdb"
+    "#8839EF",
+    "#1E66F5",
+    "#7287FD",
+    "#209FB5",
+    "#FE640B",
+    "#DF8E1D",
+    "#40A02B",
+    "#EA76CB",
+    "#179299",
+    "#DC8A78",
+    "#7C7F93",
+    "#04A5E5",
+    "#E64553",
+    "#D20F39",
+    "#DD7878",
+    "#A6E3A1",
+    "#89DCEB",
+    "#CBA6F7",
+    "#F5C2E7",
+    "#F9E2AF"
   ];
   const WEEKDAYS = ["周日", "周一", "周二", "周三", "周四", "周五", "周六"];
   const MODEL_FALLBACK_PALETTE = [
-    "#335cff",
-    "#5990ff",
-    "#1bbfe0",
-    "#30bfb5",
-    "#3ccb7f",
-    "#ffd91a",
-    "#ff9933"
+    "#1E66F5",
+    "#7287FD",
+    "#04A5E5",
+    "#179299",
+    "#40A02B",
+    "#DF8E1D",
+    "#FE640B"
   ];
   const MODEL_KNOWN_COLORS = {
-    "dreamina-seedance-2-0": "#335cff",
-    "dreamina-seedance-2-0-fast": "#5990ff",
-    "dreamina-seedance-2-0-mini": "#1bbfe0",
-    "dreamina-seedance-2-5": "#30bfb5",
-    "dreamina-seedance-2-5-flash": "#3ccb7f",
-    "dreamina-seedance-2-6": "#ffd91a",
-    "dreamina-seedance-2-6-flash": "#ff9933"
+    "dreamina-seedance-2-0": "#1E66F5",
+    "dreamina-seedance-2-0-fast": "#7287FD",
+    "dreamina-seedance-2-0-mini": "#04A5E5",
+    "dreamina-seedance-2-5": "#179299",
+    "dreamina-seedance-2-5-flash": "#40A02B",
+    "dreamina-seedance-2-6": "#DF8E1D",
+    "dreamina-seedance-2-6-flash": "#FE640B"
   };
   const MODEL_UNSPLIT = "未拆分";
 
@@ -95,6 +95,7 @@
       "heroAccounts",
       "heroRange",
       "heroLatest",
+      "heroLatestDate",
       "metricAvg",
       "metricPeak",
       "metricPeakDate",
@@ -632,6 +633,12 @@
     const latestDateObj = latestDate ? parseDate(latestDate) : null;
     const prevDate = dates.length > 1 ? dates[dates.length - 2] : null;
     const latestTotal = latestDate ? dailyTotals.get(latestDate) : 0;
+    const yesterdayDateObj = latestDateObj ? addDays(latestDateObj, -1) : null;
+    const yesterdayDate = yesterdayDateObj ? toISODate(yesterdayDateObj) : null;
+    const yesterdayTotal = yesterdayDate ? dailyTotals.get(yesterdayDate) || 0 : 0;
+    const dayBeforeDateObj = yesterdayDateObj ? addDays(yesterdayDateObj, -1) : null;
+    const dayBeforeDate = dayBeforeDateObj ? toISODate(dayBeforeDateObj) : null;
+    const dayBeforeTotal = dayBeforeDate ? dailyTotals.get(dayBeforeDate) || 0 : 0;
 
     const grandTotal = records.reduce(function (sum, record) {
       return sum + record.tokens;
@@ -760,6 +767,12 @@
       latestDateObj: latestDateObj,
       prevDate: prevDate,
       latestTotal: latestTotal,
+      yesterdayDate: yesterdayDate,
+      yesterdayDateObj: yesterdayDateObj,
+      yesterdayTotal: yesterdayTotal,
+      dayBeforeDate: dayBeforeDate,
+      dayBeforeDateObj: dayBeforeDateObj,
+      dayBeforeTotal: dayBeforeTotal,
       dailyTotals: dailyTotals,
       dailyGroups: dailyGroups,
       cards: cards,
@@ -815,6 +828,7 @@
     el.heroAccounts.textContent = "0";
     el.heroRange.textContent = "等待数据";
     el.heroLatest.textContent = "—";
+    el.heroLatestDate.textContent = "—";
     el.metricAvg.textContent = "—";
     el.metricPeak.textContent = "—";
     el.metricPeakDate.textContent = "尚无记录";
@@ -861,6 +875,7 @@
       el.heroAccounts.textContent = "0";
       el.heroRange.textContent = "等待录入";
       el.heroLatest.textContent = "—";
+      el.heroLatestDate.textContent = "—";
       el.metricAvg.textContent = "—";
       el.metricPeak.textContent = "—";
       el.metricPeakDate.textContent = "尚无记录";
@@ -882,29 +897,30 @@
     el.heroValue.textContent = totalNumber.value;
     el.heroUnit.textContent = totalNumber.unit;
     el.heroUnit.classList.toggle("is-long", totalNumber.long);
-    el.heroLatest.textContent = formatCompact(model.latestTotal);
+    el.heroLatestDate.textContent = model.yesterdayDate ? formatShortDate(model.yesterdayDate) : "—";
+    el.heroLatest.textContent = formatCompact(model.yesterdayTotal);
 
-    let deltaText = "首个记录日";
+    let deltaText = "暂无前一日数据";
     let deltaTone = "flat";
 
-    if (model.prevDate) {
-      const previousTotal = model.dailyTotals.get(model.prevDate) || 0;
+    if (model.yesterdayDate && model.dayBeforeDate) {
+      const previousTotal = model.dayBeforeTotal;
       if (previousTotal === 0) {
-        if (model.latestTotal > 0) {
-          deltaText = "上一记录日无消耗";
+        if (model.yesterdayTotal > 0) {
+          deltaText = "前一日无消耗";
           deltaTone = "up";
         } else {
-          deltaText = "与上一记录日持平";
+          deltaText = "与前一日持平";
           deltaTone = "flat";
         }
       } else {
-        const percent = ((model.latestTotal - previousTotal) / previousTotal) * 100;
+        const percent = ((model.yesterdayTotal - previousTotal) / previousTotal) * 100;
         if (Math.abs(percent) < 0.05) {
-          deltaText = "与上一记录日持平";
+          deltaText = "与前一日持平";
           deltaTone = "flat";
         } else {
           deltaText =
-            "较上一记录日 " +
+            "较前一日 " +
             (percent > 0 ? "+" : "") +
             percent.toFixed(1) +
             "%";

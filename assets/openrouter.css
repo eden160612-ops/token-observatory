@@ -377,11 +377,27 @@ body {
   border-bottom: 1px solid #eee8fa;
 }
 
+.hero-latest-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+
 .hero-latest-label {
   color: #696c75;
   font-size: 10.5px;
   font-weight: 500;
   letter-spacing: 0.02em;
+}
+
+.hero-latest-date {
+  color: #888b94;
+  font-family: var(--font-code);
+  font-size: 10px;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
 }
 
 .hero-latest strong {

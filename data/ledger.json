@@ -2138,104 +2138,104 @@
   "accounts": [
     {
       "name": "KPL02",
-      "color": "#ff6b3d",
+      "color": "#FE640B",
       "createdAt": "2026-12-28T14:21:58+08:00"
     },
     {
       "name": "KPL",
-      "color": "#e6b34a",
+      "color": "#DF8E1D",
       "createdAt": "2026-12-28T14:21:58+08:00"
     },
     {
       "name": "SYZK01",
-      "color": "#5fa99b",
+      "color": "#179299",
       "createdAt": "2026-12-28T14:26:04+08:00"
     },
     {
       "name": "UEF旧账号",
-      "color": "#7091cf",
+      "color": "#7C7F93",
       "createdAt": "2026-12-28T14:32:05+08:00"
     },
     {
       "name": "V-1",
-      "color": "#c982a9",
+      "color": "#1E66F5",
       "createdAt": "2026-12-28T14:32:05+08:00"
     },
     {
       "name": "KPL03",
-      "color": "#a8b86a",
+      "color": "#40A02B",
       "createdAt": "2026-12-28T14:32:05+08:00"
     },
     {
       "name": "SYZK03",
-      "color": "#d49763",
+      "color": "#DC8A78",
       "createdAt": "2026-12-28T14:32:05+08:00"
     },
     {
       "name": "ima-6",
-      "color": "#95a3b3",
+      "color": "#209FB5",
       "createdAt": "2026-12-28T14:36:36+08:00"
     },
     {
       "name": "V-2",
-      "color": "#dc6a62",
+      "color": "#8839EF",
       "createdAt": "2026-12-28T14:36:36+08:00"
     },
     {
       "name": "KPL04",
-      "color": "#a995c7",
+      "color": "#EA76CB",
       "createdAt": "2026-12-28T14:36:36+08:00"
     },
     {
       "name": "UEF新账号",
-      "color": "#56a8e0",
+      "color": "#04A5E5",
       "createdAt": "2026-12-28T14:36:36+08:00"
     },
     {
       "name": "Lhfh01",
-      "color": "#e06c93",
+      "color": "#E64553",
       "createdAt": "2026-12-29T10:50:16+08:00"
     },
     {
       "name": "ima-1",
-      "color": "#8a6fd1",
+      "color": "#7287FD",
       "createdAt": "2026-12-29T15:48:05+08:00"
     }
   ],
   "models": [
     {
       "name": "dreamina-seedance-2-0",
-      "color": "#335cff",
+      "color": "#1E66F5",
       "createdAt": "2026-12-29T11:32:55+08:00"
     },
     {
       "name": "dreamina-seedance-2-0-fast",
-      "color": "#5990ff",
+      "color": "#7287FD",
       "createdAt": "2026-12-29T11:32:55+08:00"
     },
     {
       "name": "dreamina-seedance-2-0-mini",
-      "color": "#1bbfe0",
+      "color": "#04A5E5",
       "createdAt": "2026-12-29T11:32:55+08:00"
     },
     {
       "name": "dreamina-seedance-2-5",
-      "color": "#30bfb5",
+      "color": "#179299",
       "createdAt": "2026-12-29T11:32:55+08:00"
     },
     {
       "name": "dreamina-seedance-2-5-flash",
-      "color": "#3ccb7f",
+      "color": "#40A02B",
       "createdAt": "2026-12-29T11:32:55+08:00"
     },
     {
       "name": "dreamina-seedance-2-6",
-      "color": "#ffd91a",
+      "color": "#DF8E1D",
       "createdAt": "2026-12-29T11:32:55+08:00"
     },
     {
       "name": "dreamina-seedance-2-6-flash",
-      "color": "#ff9933",
+      "color": "#FE640B",
       "createdAt": "2026-12-29T11:32:55+08:00"
     }
   ]
