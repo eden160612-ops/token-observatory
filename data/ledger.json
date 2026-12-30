@@ -1,0 +1,2242 @@
+{
+  "records": [
+    {
+      "date": "2026-12-15",
+      "account": "KPL",
+      "tokens": 28100000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 1824675,
+        "dreamina-seedance-2-5": 16604546,
+        "dreamina-seedance-2-5-flash": 9670779
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "account": "KPL02",
+      "tokens": 35100000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 1811613,
+        "dreamina-seedance-2-5": 23777419,
+        "dreamina-seedance-2-5-flash": 9510968
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "account": "KPL03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "account": "KPL04",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "account": "SYZK01",
+      "tokens": 14000000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:26:04+08:00",
+      "updatedAt": "2026-12-28T14:26:04+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 14000000
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "account": "SYZK03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "account": "UEF新账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "account": "UEF旧账号",
+      "tokens": 4000000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 4000000
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "account": "V-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "account": "V-2",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "account": "ima-6",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "account": "KPL",
+      "tokens": 22300000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 3472951,
+        "dreamina-seedance-2-5": 9139344,
+        "dreamina-seedance-2-5-flash": 9687705
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "account": "KPL02",
+      "tokens": 24000000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 4114286,
+        "dreamina-seedance-2-5": 7314286,
+        "dreamina-seedance-2-5-flash": 12571428
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "account": "KPL03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "account": "KPL04",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "account": "Lhfh01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "account": "SYZK01",
+      "tokens": 13100000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:26:04+08:00",
+      "updatedAt": "2026-12-28T14:26:04+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 13100000
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "account": "SYZK03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "account": "UEF新账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "account": "UEF旧账号",
+      "tokens": 3800000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 3800000
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "account": "V-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "account": "V-2",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "account": "ima-1",
+      "tokens": 248000000,
+      "note": "按柱高估读，按 100 万取整；模型按色段拆分",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 14788991,
+        "dreamina-seedance-2-5": 233211009
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "account": "ima-6",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "account": "KPL",
+      "tokens": 31300000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 2183721,
+        "dreamina-seedance-2-5": 13830233,
+        "dreamina-seedance-2-5-flash": 15286046
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "account": "KPL02",
+      "tokens": 32600000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 2735664,
+        "dreamina-seedance-2-5": 16413986,
+        "dreamina-seedance-2-5-flash": 13450350
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "account": "KPL03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "account": "KPL04",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "account": "Lhfh01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "account": "SYZK01",
+      "tokens": 5100000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:26:04+08:00",
+      "updatedAt": "2026-12-28T14:26:04+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 4760000,
+        "dreamina-seedance-2-5-flash": 340000
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "account": "SYZK03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "account": "UEF新账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "account": "UEF旧账号",
+      "tokens": 4700000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 4700000
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "account": "V-1",
+      "tokens": 145000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 3717949,
+        "dreamina-seedance-2-0-fast": 3717949,
+        "dreamina-seedance-2-0-mini": 22307692,
+        "dreamina-seedance-2-5": 115256410
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "account": "V-2",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "account": "ima-1",
+      "tokens": 188000000,
+      "note": "按柱高估读，按 100 万取整；模型按色段拆分",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 21648485,
+        "dreamina-seedance-2-5": 166351515
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "account": "ima-6",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "account": "KPL",
+      "tokens": 35500000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 3276923,
+        "dreamina-seedance-2-5": 22756410,
+        "dreamina-seedance-2-5-flash": 9466667
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "account": "KPL02",
+      "tokens": 34400000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 4556292,
+        "dreamina-seedance-2-5": 20503311,
+        "dreamina-seedance-2-5-flash": 9340397
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "account": "KPL03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "account": "KPL04",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "account": "Lhfh01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "account": "SYZK01",
+      "tokens": 16300000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:26:04+08:00",
+      "updatedAt": "2026-12-28T14:26:04+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 16300000
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "account": "SYZK03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "account": "UEF新账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "account": "UEF旧账号",
+      "tokens": 6100000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 6100000
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "account": "V-1",
+      "tokens": 413000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 21929203,
+        "dreamina-seedance-2-0-fast": 25584071,
+        "dreamina-seedance-2-0-mini": 29238938,
+        "dreamina-seedance-2-5": 336247788
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "account": "V-2",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "account": "ima-1",
+      "tokens": 124000000,
+      "note": "按柱高估读，按 100 万取整；模型按色段拆分",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 10238532,
+        "dreamina-seedance-2-5": 113761468
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "account": "ima-6",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-19",
+      "account": "KPL",
+      "tokens": 30400000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 1085714,
+        "dreamina-seedance-2-5": 19904762,
+        "dreamina-seedance-2-5-flash": 9409524
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "account": "KPL02",
+      "tokens": 36200000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 678750,
+        "dreamina-seedance-2-5": 25113750,
+        "dreamina-seedance-2-5-flash": 10407500
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "account": "KPL03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-19",
+      "account": "KPL04",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-19",
+      "account": "Lhfh01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00"
+    },
+    {
+      "date": "2026-12-19",
+      "account": "SYZK01",
+      "tokens": 10500000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:26:04+08:00",
+      "updatedAt": "2026-12-28T14:26:04+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 10274194,
+        "dreamina-seedance-2-5-flash": 225806
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "account": "SYZK03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-19",
+      "account": "UEF新账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-19",
+      "account": "UEF旧账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-19",
+      "account": "V-1",
+      "tokens": 253000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 43371429,
+        "dreamina-seedance-2-0-fast": 18071428,
+        "dreamina-seedance-2-0-mini": 28914286,
+        "dreamina-seedance-2-5": 162642857
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "account": "V-2",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-19",
+      "account": "ima-1",
+      "tokens": 178000000,
+      "note": "按柱高估读，按 100 万取整；模型按色段拆分",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 9070064,
+        "dreamina-seedance-2-5": 168929936
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "account": "ima-6",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-20",
+      "account": "KPL",
+      "tokens": 26800000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 6156757,
+        "dreamina-seedance-2-5": 14667567,
+        "dreamina-seedance-2-5-flash": 5975676
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "account": "KPL02",
+      "tokens": 21900000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 3160825,
+        "dreamina-seedance-2-5": 13546392,
+        "dreamina-seedance-2-5-flash": 5192783
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "account": "KPL03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-20",
+      "account": "KPL04",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-20",
+      "account": "Lhfh01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00"
+    },
+    {
+      "date": "2026-12-20",
+      "account": "SYZK01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-20",
+      "account": "SYZK03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-20",
+      "account": "UEF新账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-20",
+      "account": "UEF旧账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-20",
+      "account": "V-1",
+      "tokens": 286000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 21721519,
+        "dreamina-seedance-2-0-fast": 14481013,
+        "dreamina-seedance-2-0-mini": 28962025,
+        "dreamina-seedance-2-5": 220835443
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "account": "V-2",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-20",
+      "account": "ima-1",
+      "tokens": 169000000,
+      "note": "按柱高估读，按 100 万取整；模型按色段拆分",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 10208054,
+        "dreamina-seedance-2-5": 158791946
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "account": "ima-6",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-21",
+      "account": "KPL",
+      "tokens": 35800000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 2892929,
+        "dreamina-seedance-2-5": 22420202,
+        "dreamina-seedance-2-5-flash": 10486869
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "account": "KPL02",
+      "tokens": 43900000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 4752062,
+        "dreamina-seedance-2-5": 24665464,
+        "dreamina-seedance-2-5-flash": 14482474
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "account": "KPL03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-21",
+      "account": "KPL04",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-21",
+      "account": "Lhfh01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00"
+    },
+    {
+      "date": "2026-12-21",
+      "account": "SYZK01",
+      "tokens": 9600000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:26:04+08:00",
+      "updatedAt": "2026-12-28T14:26:04+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 9487059,
+        "dreamina-seedance-2-5-flash": 112941
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "account": "SYZK03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-21",
+      "account": "UEF新账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-21",
+      "account": "UEF旧账号",
+      "tokens": 6300000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 6300000
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "account": "V-1",
+      "tokens": 271000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 25986301,
+        "dreamina-seedance-2-0-fast": 14849315,
+        "dreamina-seedance-2-0-mini": 14849315,
+        "dreamina-seedance-2-5": 215315069
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "account": "V-2",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-21",
+      "account": "ima-1",
+      "tokens": 97000000,
+      "note": "按柱高估读，按 100 万取整；模型按色段拆分",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 5639535,
+        "dreamina-seedance-2-5": 91360465
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "account": "ima-6",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-22",
+      "account": "KPL",
+      "tokens": 32200000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 1266292,
+        "dreamina-seedance-2-5": 11396629,
+        "dreamina-seedance-2-5-flash": 19537079
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "account": "KPL02",
+      "tokens": 34200000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 452980,
+        "dreamina-seedance-2-5": 15627815,
+        "dreamina-seedance-2-5-flash": 18119205
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "account": "KPL03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-22",
+      "account": "KPL04",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-22",
+      "account": "Lhfh01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00"
+    },
+    {
+      "date": "2026-12-22",
+      "account": "SYZK01",
+      "tokens": 9700000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:26:04+08:00",
+      "updatedAt": "2026-12-28T14:26:04+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 9700000
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "account": "SYZK03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-22",
+      "account": "UEF新账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-22",
+      "account": "UEF旧账号",
+      "tokens": 5600000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 5600000
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "account": "V-1",
+      "tokens": 456000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 43776000,
+        "dreamina-seedance-2-0-fast": 29184000,
+        "dreamina-seedance-2-0-mini": 21888000,
+        "dreamina-seedance-2-5": 350208000,
+        "dreamina-seedance-2-6": 10944000
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "account": "V-2",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-22",
+      "account": "ima-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00"
+    },
+    {
+      "date": "2026-12-22",
+      "account": "ima-6",
+      "tokens": 40200000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-28T14:36:36+08:00",
+      "models": {
+        "dreamina-seedance-2-0-fast": 4838889,
+        "dreamina-seedance-2-5": 22333333,
+        "dreamina-seedance-2-6": 13027778
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "account": "KPL",
+      "tokens": 21400000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 1088136,
+        "dreamina-seedance-2-5": 7254237,
+        "dreamina-seedance-2-5-flash": 13057627
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "account": "KPL02",
+      "tokens": 25800000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 913274,
+        "dreamina-seedance-2-5": 8904425,
+        "dreamina-seedance-2-5-flash": 15982301
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "account": "KPL03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "account": "KPL04",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "account": "Lhfh01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "account": "SYZK01",
+      "tokens": 700000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:26:04+08:00",
+      "updatedAt": "2026-12-28T14:26:04+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 583333,
+        "dreamina-seedance-2-5-flash": 116667
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "account": "SYZK03",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "account": "UEF新账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "account": "UEF旧账号",
+      "tokens": 8100000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 8100000
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "account": "V-1",
+      "tokens": 760000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 200961538,
+        "dreamina-seedance-2-0-fast": 18269231,
+        "dreamina-seedance-2-0-mini": 40192308,
+        "dreamina-seedance-2-5": 423846154,
+        "dreamina-seedance-2-6": 73076923,
+        "dreamina-seedance-2-6-flash": 3653846
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "account": "V-2",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "account": "ima-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "account": "ima-6",
+      "tokens": 62600000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-28T14:36:36+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 21473256,
+        "dreamina-seedance-2-0-fast": 363954,
+        "dreamina-seedance-2-5": 33119767,
+        "dreamina-seedance-2-6": 6551163,
+        "dreamina-seedance-2-6-flash": 1091860
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "account": "KPL",
+      "tokens": 10300000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 6253571,
+        "dreamina-seedance-2-5-flash": 4046429
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "account": "KPL02",
+      "tokens": 10600000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:21:58+08:00",
+      "updatedAt": "2026-12-28T14:21:58+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 6595556,
+        "dreamina-seedance-2-5-flash": 4004444
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "account": "KPL03",
+      "tokens": 41000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 6833333,
+        "dreamina-seedance-2-5": 19133333,
+        "dreamina-seedance-2-5-flash": 15033334
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "account": "KPL04",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-24",
+      "account": "Lhfh01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00"
+    },
+    {
+      "date": "2026-12-24",
+      "account": "SYZK01",
+      "tokens": 20900000,
+      "note": "按截图中柱高估读，日值取整至10万",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:26:04+08:00",
+      "updatedAt": "2026-12-28T14:26:04+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 20900000
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "account": "SYZK03",
+      "tokens": 80000,
+      "note": "按柱高估读，按 1 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 80000
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "account": "UEF新账号",
+      "tokens": 2570000,
+      "note": "按柱高估读，按 1 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-29T11:04:29+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 1875405,
+        "dreamina-seedance-2-5-flash": 694595
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "account": "UEF旧账号",
+      "tokens": 900000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 900000
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "account": "V-1",
+      "tokens": 156000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 40857143,
+        "dreamina-seedance-2-0-fast": 3714286,
+        "dreamina-seedance-2-0-mini": 3714286,
+        "dreamina-seedance-2-5": 70571428,
+        "dreamina-seedance-2-6": 29714286,
+        "dreamina-seedance-2-6-flash": 7428571
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "account": "V-2",
+      "tokens": 163000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-29T11:04:29+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 9314286,
+        "dreamina-seedance-2-0-fast": 9314286,
+        "dreamina-seedance-2-0-mini": 9314286,
+        "dreamina-seedance-2-5": 116428571,
+        "dreamina-seedance-2-6": 9314286,
+        "dreamina-seedance-2-6-flash": 9314285
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "account": "ima-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00"
+    },
+    {
+      "date": "2026-12-24",
+      "account": "ima-6",
+      "tokens": 67300000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-28T14:36:36+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 31455435,
+        "dreamina-seedance-2-0-fast": 365761,
+        "dreamina-seedance-2-5": 35113043,
+        "dreamina-seedance-2-6": 365761
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "account": "KPL",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-25",
+      "account": "KPL02",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-25",
+      "account": "KPL03",
+      "tokens": 99000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 5876712,
+        "dreamina-seedance-2-5": 61479452,
+        "dreamina-seedance-2-5-flash": 31643836
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "account": "KPL04",
+      "tokens": 39100000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-28T14:36:36+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 1629167,
+        "dreamina-seedance-2-5": 27152778,
+        "dreamina-seedance-2-5-flash": 10318055
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "account": "Lhfh01",
+      "tokens": 325600,
+      "note": "按柱高估读，按 100 取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 40985,
+        "dreamina-seedance-2-0-fast": 40985,
+        "dreamina-seedance-2-0-mini": 40984,
+        "dreamina-seedance-2-5": 77415,
+        "dreamina-seedance-2-5-flash": 38708,
+        "dreamina-seedance-2-6-flash": 86523
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "account": "SYZK01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-25",
+      "account": "SYZK03",
+      "tokens": 15050000,
+      "note": "按柱高估读，按 1 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-29T11:04:29+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 14480541,
+        "dreamina-seedance-2-6": 569459
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "account": "UEF新账号",
+      "tokens": 12640000,
+      "note": "按柱高估读，按 1 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-29T11:04:29+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 12572406,
+        "dreamina-seedance-2-5-flash": 67594
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "account": "UEF旧账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-25",
+      "account": "V-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-25",
+      "account": "V-2",
+      "tokens": 502000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-28T14:36:36+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 31945455,
+        "dreamina-seedance-2-0-fast": 13690909,
+        "dreamina-seedance-2-0-mini": 22818182,
+        "dreamina-seedance-2-5": 241872727,
+        "dreamina-seedance-2-6": 127781818,
+        "dreamina-seedance-2-6-flash": 63890909
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "account": "ima-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00"
+    },
+    {
+      "date": "2026-12-25",
+      "account": "ima-6",
+      "tokens": 71000000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-28T14:36:36+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 39891752,
+        "dreamina-seedance-2-0-mini": 731959,
+        "dreamina-seedance-2-5": 25618557,
+        "dreamina-seedance-2-6": 3659794,
+        "dreamina-seedance-2-6-flash": 1097938
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "account": "KPL",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-26",
+      "account": "KPL02",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-26",
+      "account": "KPL03",
+      "tokens": 30000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 1363636,
+        "dreamina-seedance-2-5": 15454546,
+        "dreamina-seedance-2-5-flash": 13181818
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "account": "KPL04",
+      "tokens": 36100000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-28T14:36:36+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 2442857,
+        "dreamina-seedance-2-5": 17371429,
+        "dreamina-seedance-2-5-flash": 16285714
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "account": "Lhfh01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00"
+    },
+    {
+      "date": "2026-12-26",
+      "account": "SYZK01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-26",
+      "account": "SYZK03",
+      "tokens": 15540000,
+      "note": "按柱高估读，按 1 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-29T11:04:29+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 15458639,
+        "dreamina-seedance-2-5-flash": 81361
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "account": "UEF新账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-26",
+      "account": "UEF旧账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-26",
+      "account": "V-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-26",
+      "account": "V-2",
+      "tokens": 321000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-29T11:04:29+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 13956522,
+        "dreamina-seedance-2-0-fast": 9304348,
+        "dreamina-seedance-2-0-mini": 13956522,
+        "dreamina-seedance-2-5": 116304348,
+        "dreamina-seedance-2-6": 83739130,
+        "dreamina-seedance-2-6-flash": 83739130
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "account": "ima-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00"
+    },
+    {
+      "date": "2026-12-26",
+      "account": "ima-6",
+      "tokens": 76700000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-28T14:36:36+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 22069340,
+        "dreamina-seedance-2-0-fast": 361793,
+        "dreamina-seedance-2-5": 42691509,
+        "dreamina-seedance-2-6": 11215566,
+        "dreamina-seedance-2-6-flash": 361792
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "account": "KPL",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-27",
+      "account": "KPL02",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-27",
+      "account": "KPL03",
+      "tokens": 43000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 2263158,
+        "dreamina-seedance-2-5": 28515789,
+        "dreamina-seedance-2-5-flash": 12221053
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "account": "KPL04",
+      "tokens": 47000000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-28T14:36:36+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 3260116,
+        "dreamina-seedance-2-5": 31242774,
+        "dreamina-seedance-2-5-flash": 12497110
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "account": "Lhfh01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00"
+    },
+    {
+      "date": "2026-12-27",
+      "account": "SYZK01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-27",
+      "account": "SYZK03",
+      "tokens": 1460000,
+      "note": "按柱高估读，按 1 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 1378889,
+        "dreamina-seedance-2-5-flash": 81111
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "account": "UEF新账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-27",
+      "account": "UEF旧账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-27",
+      "account": "V-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-27",
+      "account": "V-2",
+      "tokens": 534000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-29T11:04:29+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 13692308,
+        "dreamina-seedance-2-0-fast": 9128205,
+        "dreamina-seedance-2-0-mini": 13692308,
+        "dreamina-seedance-2-5": 182564102,
+        "dreamina-seedance-2-6": 209948718,
+        "dreamina-seedance-2-6-flash": 104974359
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "account": "ima-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00"
+    },
+    {
+      "date": "2026-12-27",
+      "account": "ima-6",
+      "tokens": 39500000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-28T14:36:36+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 7247706,
+        "dreamina-seedance-2-5": 32252294
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "account": "KPL",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-28",
+      "account": "KPL02",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-28",
+      "account": "KPL03",
+      "tokens": 42000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-28T14:32:05+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 2282609,
+        "dreamina-seedance-2-5": 24195652,
+        "dreamina-seedance-2-5-flash": 15521739
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "account": "KPL04",
+      "tokens": 56500000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-28T14:36:36+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 1910628,
+        "dreamina-seedance-2-5": 33026570,
+        "dreamina-seedance-2-5-flash": 21562802
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "account": "Lhfh01",
+      "tokens": 479400,
+      "note": "按柱高估读，按 100 取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00",
+      "models": {
+        "dreamina-seedance-2-6": 391208,
+        "dreamina-seedance-2-6-flash": 88192
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "account": "SYZK01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-28",
+      "account": "SYZK03",
+      "tokens": 17820000,
+      "note": "按柱高估读，按 1 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:32:05+08:00",
+      "updatedAt": "2026-12-29T11:04:29+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 12286849,
+        "dreamina-seedance-2-5-flash": 406849,
+        "dreamina-seedance-2-6": 5126302
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "account": "UEF新账号",
+      "tokens": 8450000,
+      "note": "按柱高估读，按 1 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-29T11:04:29+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 8382400,
+        "dreamina-seedance-2-5-flash": 67600
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "account": "UEF旧账号",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-28",
+      "account": "V-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-28T14:58:28+08:00",
+      "updatedAt": "2026-12-28T14:58:28+08:00"
+    },
+    {
+      "date": "2026-12-28",
+      "account": "V-2",
+      "tokens": 828000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-29T11:04:29+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 27296703,
+        "dreamina-seedance-2-0-fast": 9098901,
+        "dreamina-seedance-2-0-mini": 18197802,
+        "dreamina-seedance-2-5": 386703297,
+        "dreamina-seedance-2-6": 227472528,
+        "dreamina-seedance-2-6-flash": 159230769
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "account": "ima-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00"
+    },
+    {
+      "date": "2026-12-28",
+      "account": "ima-6",
+      "tokens": 42400000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-28T14:36:36+08:00",
+      "updatedAt": "2026-12-29T11:04:29+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 6944828,
+        "dreamina-seedance-2-5": 29241379,
+        "dreamina-seedance-2-6": 4020690,
+        "dreamina-seedance-2-6-flash": 2193103
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "account": "Lhfh01",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T10:50:16+08:00",
+      "updatedAt": "2026-12-29T10:50:16+08:00"
+    },
+    {
+      "date": "2026-12-29",
+      "account": "SYZK03",
+      "tokens": 46287000,
+      "note": "按柱高估读，按 1 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-29T11:04:29+08:00",
+      "updatedAt": "2026-12-30T13:37:37+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 42887000,
+        "dreamina-seedance-2-5-flash": 3400000
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "account": "UEF新账号",
+      "tokens": 1890000,
+      "note": "按柱高估读，按 1 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-29T11:04:29+08:00",
+      "updatedAt": "2026-12-29T11:04:29+08:00",
+      "models": {
+        "dreamina-seedance-2-5": 1890000
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "account": "V-2",
+      "tokens": 788000000,
+      "note": "按柱高估读，按 100 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-29T11:04:29+08:00",
+      "updatedAt": "2026-12-30T10:25:28+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 41000000,
+        "dreamina-seedance-2-0-fast": 18000000,
+        "dreamina-seedance-2-0-mini": 27000000,
+        "dreamina-seedance-2-5": 236000000,
+        "dreamina-seedance-2-6": 380000000,
+        "dreamina-seedance-2-6-flash": 86000000
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "account": "ima-1",
+      "tokens": 0,
+      "note": "截图空白日按 0 录入",
+      "source": "补录（空白日）",
+      "createdAt": "2026-12-29T15:48:05+08:00",
+      "updatedAt": "2026-12-29T15:48:05+08:00"
+    },
+    {
+      "date": "2026-12-29",
+      "account": "ima-6",
+      "tokens": 40000000,
+      "note": "按柱高估读，按 10 万取整",
+      "source": "截图（柱状图估读）",
+      "createdAt": "2026-12-29T11:04:29+08:00",
+      "updatedAt": "2026-12-30T10:25:28+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 2900000,
+        "dreamina-seedance-2-5": 29800000,
+        "dreamina-seedance-2-6": 5800000,
+        "dreamina-seedance-2-6-flash": 1500000
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "account": "SYZK03",
+      "tokens": 0,
+      "note": "",
+      "source": "截图",
+      "createdAt": "2026-12-30T13:37:37+08:00",
+      "updatedAt": "2026-12-30T13:37:37+08:00"
+    },
+    {
+      "date": "2026-12-30",
+      "account": "V-2",
+      "tokens": 0,
+      "note": "",
+      "source": "截图",
+      "createdAt": "2026-12-30T10:25:28+08:00",
+      "updatedAt": "2026-12-30T10:25:28+08:00"
+    },
+    {
+      "date": "2026-12-30",
+      "account": "ima-6",
+      "tokens": 28800000,
+      "note": "",
+      "source": "截图",
+      "createdAt": "2026-12-30T10:25:28+08:00",
+      "updatedAt": "2026-12-30T10:25:28+08:00",
+      "models": {
+        "dreamina-seedance-2-0": 1500000,
+        "dreamina-seedance-2-5": 25200000,
+        "dreamina-seedance-2-6": 2100000
+      }
+    }
+  ],
+  "meta": {
+    "updatedAt": "2026-12-30T13:37:37+08:00",
+    "title": "Token 消耗观测台",
+    "timezone": "Asia/Shanghai",
+    "createdAt": "2026-12-28T11:32:31+08:00"
+  },
+  "accounts": [
+    {
+      "name": "KPL02",
+      "color": "#ff6b3d",
+      "createdAt": "2026-12-28T14:21:58+08:00"
+    },
+    {
+      "name": "KPL",
+      "color": "#e6b34a",
+      "createdAt": "2026-12-28T14:21:58+08:00"
+    },
+    {
+      "name": "SYZK01",
+      "color": "#5fa99b",
+      "createdAt": "2026-12-28T14:26:04+08:00"
+    },
+    {
+      "name": "UEF旧账号",
+      "color": "#7091cf",
+      "createdAt": "2026-12-28T14:32:05+08:00"
+    },
+    {
+      "name": "V-1",
+      "color": "#c982a9",
+      "createdAt": "2026-12-28T14:32:05+08:00"
+    },
+    {
+      "name": "KPL03",
+      "color": "#a8b86a",
+      "createdAt": "2026-12-28T14:32:05+08:00"
+    },
+    {
+      "name": "SYZK03",
+      "color": "#d49763",
+      "createdAt": "2026-12-28T14:32:05+08:00"
+    },
+    {
+      "name": "ima-6",
+      "color": "#95a3b3",
+      "createdAt": "2026-12-28T14:36:36+08:00"
+    },
+    {
+      "name": "V-2",
+      "color": "#dc6a62",
+      "createdAt": "2026-12-28T14:36:36+08:00"
+    },
+    {
+      "name": "KPL04",
+      "color": "#a995c7",
+      "createdAt": "2026-12-28T14:36:36+08:00"
+    },
+    {
+      "name": "UEF新账号",
+      "color": "#56a8e0",
+      "createdAt": "2026-12-28T14:36:36+08:00"
+    },
+    {
+      "name": "Lhfh01",
+      "color": "#e06c93",
+      "createdAt": "2026-12-29T10:50:16+08:00"
+    },
+    {
+      "name": "ima-1",
+      "color": "#8a6fd1",
+      "createdAt": "2026-12-29T15:48:05+08:00"
+    }
+  ],
+  "models": [
+    {
+      "name": "dreamina-seedance-2-0",
+      "color": "#335cff",
+      "createdAt": "2026-12-29T11:32:55+08:00"
+    },
+    {
+      "name": "dreamina-seedance-2-0-fast",
+      "color": "#5990ff",
+      "createdAt": "2026-12-29T11:32:55+08:00"
+    },
+    {
+      "name": "dreamina-seedance-2-0-mini",
+      "color": "#1bbfe0",
+      "createdAt": "2026-12-29T11:32:55+08:00"
+    },
+    {
+      "name": "dreamina-seedance-2-5",
+      "color": "#30bfb5",
+      "createdAt": "2026-12-29T11:32:55+08:00"
+    },
+    {
+      "name": "dreamina-seedance-2-5-flash",
+      "color": "#3ccb7f",
+      "createdAt": "2026-12-29T11:32:55+08:00"
+    },
+    {
+      "name": "dreamina-seedance-2-6",
+      "color": "#ffd91a",
+      "createdAt": "2026-12-29T11:32:55+08:00"
+    },
+    {
+      "name": "dreamina-seedance-2-6-flash",
+      "color": "#ff9933",
+      "createdAt": "2026-12-29T11:32:55+08:00"
+    }
+  ]
+}

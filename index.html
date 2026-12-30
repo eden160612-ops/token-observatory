@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Token 日消耗台账：按账号和模型记录、归纳并观察趋势。">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Token 观测台 · 每日消耗台账</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/dashboard.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#overview" aria-label="Token 观测台，返回总览">
+        <img class="brand-mark" src="assets/favicon.svg" alt="">
+        <span class="brand-copy">
+          <strong>Token 观测台</strong>
+          <small>Daily Token Ledger</small>
+        </span>
+      </a>
+
+      <nav class="top-nav" aria-label="页面导航">
+        <a class="nav-link is-active" href="#overview" data-section="overview" aria-current="page">总览</a>
+        <a class="nav-link" href="#trend" data-section="trend">走势</a>
+        <a class="nav-link" href="#models" data-section="models" data-nav-requires-data hidden>模型</a>
+        <a class="nav-link" href="#accounts" data-section="accounts" data-nav-requires-data hidden>账号</a>
+        <a class="nav-link" href="#ledger" data-section="ledger" data-nav-requires-data hidden>明细</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="status-pill" id="syncStatus" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="syncText">正在连接台账</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main" id="main">
+        <section class="hero" id="overview" aria-labelledby="heroTitle">
+          <div class="hero-card">
+            <div class="hero-top">
+              <p class="hero-eyebrow">
+                <span class="hero-eyebrow-mark" aria-hidden="true"></span>
+                <span id="heroDate">正在读取记录…</span>
+              </p>
+              <span class="hero-scope">全部记录日</span>
+            </div>
+
+            <div class="hero-grid">
+              <div class="hero-primary">
+                <p class="hero-label">累计 Token 消耗</p>
+                <h1 class="hero-title" id="heroTitle">
+                  <span class="sr-only">累计 Token 消耗：</span>
+                  <span class="hero-value" id="heroValue">待</span>
+                  <span class="hero-unit" id="heroUnit">录入</span>
+                </h1>
+                <div class="hero-meta" aria-label="数据范围">
+                  <span><b id="heroAccounts">0</b> 个账号</span>
+                  <i aria-hidden="true"></i>
+                  <span><b id="metricDays">—</b> 个记录日</span>
+                  <i aria-hidden="true"></i>
+                  <span id="heroRange">等待录入</span>
+                </div>
+              </div>
+
+              <aside class="hero-side" aria-label="关键指标">
+                <div class="hero-latest">
+                  <span class="hero-latest-label">最新一日</span>
+                  <strong id="heroLatest">—</strong>
+                  <span class="delta-chip is-muted" id="heroDelta">等待第一张截图</span>
+                </div>
+
+                <div class="hero-stats">
+                  <div class="hero-stat">
+                    <span>全部日期日均</span>
+                    <b id="metricAvg">—</b>
+                  </div>
+                  <div class="hero-stat">
+                    <span>单日峰值</span>
+                    <b id="metricPeak">—</b>
+                    <small id="metricPeakDate">尚无记录</small>
+                  </div>
+                </div>
+              </aside>
+            </div>
+
+            <div class="hero-foot">
+              <span class="hero-foot-note"><i aria-hidden="true"></i>数据自动同步</span>
+              <span class="hero-foot-updated" id="footerUpdated">等待第一张截图</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="trend" aria-labelledby="trendHeading">
+          <header class="section-head">
+            <div class="section-title">
+              <h2 id="trendHeading">日消耗走势</h2>
+            </div>
+            <p class="section-deck">每根柱体按账号拆分，折线是当日合计。只呈现已经录入的日期，空白日按 0 记录。</p>
+          </header>
+
+          <div class="chart-panel">
+            <div class="chart-panel-head">
+              <div class="chart-panel-info">
+                <div class="chart-legend" id="chartLegend" aria-label="图表图例"></div>
+                <p class="chart-summary" id="chartSummary">等待数据</p>
+              </div>
+
+              <div class="chart-controls" aria-label="图表筛选">
+                <div class="control-group">
+                  <span class="control-label" id="rangeLabel">时间范围</span>
+                  <div class="segmented" role="group" aria-labelledby="rangeLabel">
+                    <button class="seg-btn" type="button" data-range="7" aria-pressed="false">7 天</button>
+                    <button class="seg-btn" type="button" data-range="30" aria-pressed="false">30 天</button>
+                    <button class="seg-btn is-active" type="button" data-range="all" aria-pressed="true">全部</button>
+                  </div>
+                </div>
+                <div class="control-group">
+                  <label class="control-label" for="accountFilter">账号</label>
+                  <div class="select-wrap">
+                    <select id="accountFilter" disabled>
+                      <option value="all">全部账号</option>
+                    </select>
+                    <span class="select-chevron" aria-hidden="true">⌄</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="chart-body">
+              <div class="chart-scroll" id="chartScroll" hidden>
+                <svg id="trendChart" role="group" aria-label="日 Token 消耗走势图"></svg>
+              </div>
+              <div class="chart-empty" id="chartEmpty">
+                <div class="empty-signal" aria-hidden="true"></div>
+                <p class="chart-empty-title" id="chartEmptyTitle">正在读取记录…</p>
+                <p class="chart-empty-text" id="chartEmptyText">台账加载后，这里会出现每天的消耗走势。</p>
+              </div>
+            </div>
+
+            <div class="chart-panel-foot">
+              <span>按录入日期等距排列 · 空白日按 0 记录</span>
+              <span>悬停或聚焦柱体，查看当日明细</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="models" aria-labelledby="modelsHeading" hidden>
+          <header class="section-head">
+            <div class="section-title">
+              <h2 id="modelsHeading">模型消耗</h2>
+            </div>
+            <p class="section-deck">跨账号汇总每个模型的日消耗。模型拆分按截图里的色段估读，日合计已对齐账号总量；点击模型可只看它的走势，再点一次回到全部模型。</p>
+          </header>
+
+          <div class="model-panel">
+            <div class="model-lead">
+              <div class="panel-top">
+                <span>模型消耗合计</span>
+                <span class="panel-top-status"><i aria-hidden="true"></i>全部记录日</span>
+              </div>
+              <strong class="model-total" id="modelTotal">—</strong>
+              <div class="model-share-bar" id="modelShareBar" aria-hidden="true"></div>
+              <p class="model-lead-text" id="modelLeadText">等待数据</p>
+            </div>
+            <div class="model-list" id="modelList" aria-label="模型累计消耗排行"></div>
+          </div>
+
+          <div class="chart-panel model-chart-panel">
+            <div class="chart-panel-head">
+              <div class="chart-panel-info">
+                <div class="chart-legend" id="modelChartLegend" aria-label="模型图例"></div>
+                <p class="chart-summary" id="modelChartSummary">等待数据</p>
+              </div>
+
+              <div class="chart-controls" aria-label="模型图表筛选">
+                <div class="control-group">
+                  <span class="control-label" id="modelRangeLabel">时间范围</span>
+                  <div class="segmented" role="group" aria-labelledby="modelRangeLabel">
+                    <button class="seg-btn" type="button" data-model-range="7" aria-pressed="false">7 天</button>
+                    <button class="seg-btn" type="button" data-model-range="30" aria-pressed="false">30 天</button>
+                    <button class="seg-btn is-active" type="button" data-model-range="all" aria-pressed="true">全部</button>
+                  </div>
+                </div>
+                <button class="model-reset" id="modelReset" type="button" hidden>看全部模型</button>
+              </div>
+            </div>
+
+            <div class="chart-body">
+              <div class="chart-scroll" id="modelChartScroll" hidden>
+                <svg id="modelTrendChart" role="group" aria-label="模型日 Token 消耗走势图"></svg>
+              </div>
+              <div class="chart-empty" id="modelChartEmpty" hidden>
+                <div class="empty-signal" aria-hidden="true"></div>
+                <p class="chart-empty-title" id="modelChartEmptyTitle">正在读取模型记录…</p>
+                <p class="chart-empty-text" id="modelChartEmptyText">模型拆分会随台账一起加载。</p>
+              </div>
+            </div>
+
+            <div class="chart-panel-foot">
+              <span>模型拆分为截图色段估读 · 空白日按 0 记录</span>
+              <span>悬停或聚焦柱体，查看模型明细</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="onboarding" id="onboarding" aria-labelledby="onboardingTitle">
+          <div class="onboarding-copy">
+            <p class="kicker">开始使用</p>
+            <h2 id="onboardingTitle">把第一张截图发给我。</h2>
+            <p class="onboarding-text">在截图上标好账号名，我会读取日期、账号名和当日 Token 消耗并记入台账。不需要手动填表。</p>
+          </div>
+          <ol class="onboarding-steps">
+            <li>
+              <span class="step-no">01</span>
+              <div>
+                <span class="step-name">发截图</span>
+                <span class="step-desc">截图里包含账号当日的 Token 消耗</span>
+              </div>
+            </li>
+            <li>
+              <span class="step-no">02</span>
+              <div>
+                <span class="step-name">标账号</span>
+                <span class="step-desc">在图上标出账号名称，其余交给我</span>
+              </div>
+            </li>
+            <li>
+              <span class="step-no">03</span>
+              <div>
+                <span class="step-name">看趋势</span>
+                <span class="step-desc">录入后页面会自动刷新，形成账号走势</span>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="section" id="accounts" aria-labelledby="accountsHeading" hidden>
+          <header class="section-head">
+            <div class="section-title">
+              <h2 id="accountsHeading">账号消耗</h2>
+            </div>
+            <p class="section-deck">按累计消耗从高到低排列。点击账号可筛选走势，再点一次回到全部账号。</p>
+          </header>
+
+          <div class="account-grid" id="accountGrid"></div>
+        </section>
+
+        <section class="section" id="ledger" aria-labelledby="ledgerHeading" hidden>
+          <header class="section-head">
+            <div class="section-title">
+              <h2 id="ledgerHeading">每日明细</h2>
+            </div>
+            <p class="section-deck">按日期归档，展示当天各账号的消耗。搜索只筛选账号和日期，不改变当日合计。</p>
+          </header>
+
+          <div class="ledger-toolbar">
+            <p class="ledger-count" id="ledgerCount">等待录入</p>
+            <div class="ledger-tools">
+              <label class="zero-toggle">
+                <input id="hideZero" type="checkbox" checked>
+                <span>隐藏 0 消耗</span>
+              </label>
+              <label class="search-field" for="ledgerSearch">
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="m12.5 12.5 4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span class="sr-only">搜索日期或账号</span>
+                <input id="ledgerSearch" type="search" placeholder="搜索日期或账号" autocomplete="off" spellcheck="false">
+              </label>
+            </div>
+          </div>
+
+          <div class="ledger-panel">
+            <div class="ledger-panel-head">
+              <span>每日记录</span>
+              <span>按日期倒序</span>
+            </div>
+            <div class="ledger-list" id="ledgerList"></div>
+            <button class="ledger-more" id="ledgerMore" type="button" aria-controls="ledgerList" aria-expanded="false" hidden>展开全部记录</button>
+          </div>
+        </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Token 观测台 · 日消耗台账</span>
+    <span>模型拆分为截图色段估读，日合计以账号总量为准</span>
+  </footer>
+
+  <div class="chart-tooltip" id="chartTooltip" role="tooltip" aria-hidden="true"></div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
